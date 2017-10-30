@@ -1,3 +1,0 @@
-* Pagador
-* Recebedor
-* Gerente
